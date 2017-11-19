@@ -17,4 +17,4 @@ disable util
 This will disable all commands except `!credits`, `!data`, `!learn` and `!weak`.
 
 ## Group chat creation
-If you want to allow drivers(%) and above to create group chats you must setup a category. Create a new category with any name and then
+If you want to allow drivers(%) and above to create group chats you must setup a category. Create a new category with any name and then run the command `!groupchatcategory <category name>`. Drivers can now use `!creategroupchat <name> [nsfw]` to create a special private channel!
