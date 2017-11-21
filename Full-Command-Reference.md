@@ -15,7 +15,7 @@
 | util | prefix | prefix [value] | Shows or sets the command prefix. | N/A for getting. Server owner for setting. |
 | util | ping | ping | Checks the bot's ping to the Discord server. | N/A |
 | util | eval | eval \<code> | Executes JavaScript code. | Bot owner |
-| util | giveaway | giveaway [arg1...arg7] | Commands for giveaways. Detailed on giveaways page! | See (giveaways page)[https://github.com/Spindlyskit/showdown-discord-bot/wiki/Giveaways] for details. |
+| util | giveaway | giveaway [arg1...arg7] | Commands for giveaways. Detailed on giveaways page! | See [giveaways page](https://github.com/Spindlyskit/showdown-discord-bot/wiki/Giveaways) for details. |
 | util | join | join \<chat> | Join a group chat with the name specified. | N/A |
 | util | leave | join \<chat> | Leave a group chat with the name specified. | N/A |
 | voice | embed | embed \<title> \<description> [color] [image] | Embed a message. | + |
