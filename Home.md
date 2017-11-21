@@ -6,3 +6,12 @@ Remember that this bot is not made by the same people as [Pokémon Showdown](psi
 Please check Getting Started for how to get the bot set up!
 
 If you are having an issue, please check out the FAQ!
+
+## Wiki Terminology
+These terms are used to throughout the wiki to denote certain things. Be sure to read this section to make sure you know I'm on about.
+
+| Term | Meaning |
+| ---- | ------- |
+| [p] | Bot Prefix |
+| \<*text*> | Required input/argument |
+| \[*text*] | Optional input/argument |
