@@ -1,4 +1,4 @@
-# Welcome to the showdown-discord-bot wiki!
+# Welcome to the Rotom Discord-bot wiki!
 
 Here, you'll find some guides for using the Showdown Discord bot!
 Remember that this bot is not made by the same people as [Pokémon Showdown](psim.us)
